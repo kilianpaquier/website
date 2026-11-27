@@ -4,7 +4,11 @@ description: |-
   Thème portfolio **Hugo** inspiré de [**GitHub Style**](https://github.com/MeiK2333/github-style)
   et basé sur les styles [**Primer**](https://primer.style/product/), le *Design System* de **GitHub**
 params:
-  url: https://gitlab.com/kilianpaquier/hugo-primer
+  urls:
+    - name: GitLab
+      url: https://gitlab.com/kilianpaquier/hugo-primer
+    - name: GitHub
+      url: https://github.com/kilianpaquier/hugo-primer
 pin: true
 tags:
   - GoHugo

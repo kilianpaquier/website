@@ -5,7 +5,11 @@ description: |-
   pour fusionner la branche publiée dans d'autres branches,
   avec ouverture d'une *pull* ou *merge request* en cas de conflits (**GitLab**, **GitHub**, **Gitea**, **Forgejo**, **Bitbucket**)
 params:
-  url: https://gitlab.com/kilianpaquier/semantic-release-backmerge
+  urls:
+    - name: GitLab
+      url: https://gitlab.com/kilianpaquier/semantic-release-backmerge
+    - name: GitHub
+      url: https://github.com/kilianpaquier/semantic-release-backmerge
 pin: true
 tags:
   - TypeScript
