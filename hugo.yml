@@ -3,7 +3,9 @@ title: Kilian PAQUIER
 
 copyright: Copyright © 2025 Kilian PAQUIER
 
-cleanDestinationDir: true
+build:
+  cleanDestinationDir:
+    enable: true
 enableGitInfo: true
 ignoreCache: false
 minify:
@@ -60,7 +62,7 @@ params:
   reveal_hugo:
     hash: true
     # highlight_theme: github
-    history: true
+    history: false
     # previewLinks: true
     theme: white
     load_default_plugins: false
