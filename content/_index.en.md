@@ -202,8 +202,11 @@ Stacks: *Java, Spring, Quarkus, GitLab CI/CD, Karatelabs, Docker, Kubernetes, He
 
 <!-- Professional Cloud Developer -->
 
-{{% media-card src="/educations/pcd.webp"
-  icon="/static/primer/verified-16.svg" icon-class="fgColor-success"
+{{% media-card
+  icon="/static/primer/verified-16.svg"
+  icon-class="fgColor-success"
+  label="Professional Cloud Developer"
+  src="/educations/pcd.webp"
   url="https://www.credly.com/badges/30c541da-362b-4c9d-9282-1efb49bd8d73" %}}
 
 ### Professional Cloud Developer
@@ -217,8 +220,11 @@ October 2026
 
 <!-- GitLab CI/CD Associate -->
 
-{{% media-card src="/educations/gitlab-cicd.webp"
-  icon="/static/primer/verified-16.svg" icon-class="fgColor-success"
+{{% media-card
+  icon="/static/primer/verified-16.svg"
+  icon-class="fgColor-success"
+  label="CI/CD Associate"
+  src="/educations/gitlab-cicd.webp"
   url="https://www.credly.com/badges/087732e8-6ba8-4c62-b3cc-fe870588cf57" %}}
 
 ### CI/CD Associate
@@ -232,8 +238,11 @@ October 2026
 
 <!-- Associate Cloud Engineer -->
 
-{{% media-card src="/educations/ace.webp"
-  icon="/static/primer/verified-16.svg" icon-class="fgColor-success"
+{{% media-card
+  icon="/static/primer/verified-16.svg"
+  icon-class="fgColor-success"
+  label="Associate Cloud Engineer"
+  src="/educations/ace.webp"
   url="https://www.credly.com/badges/df6e8a8f-8743-4784-9775-921712c4ae91" %}}
 
 ### Associate Cloud Engineer
@@ -247,8 +256,11 @@ September 2026
 
 <!-- Professional Scrum Master I -->
 
-{{% media-card src="/educations/psmi.webp"
-  icon="/static/primer/verified-16.svg" icon-class="fgColor-success"
+{{% media-card
+  icon="/static/primer/verified-16.svg"
+  icon-class="fgColor-success"
+  label="Professional Scrum Master™ I"
+  src="/educations/psmi.webp"
   url="https://www.credly.com/badges/6a0d3859-9d25-43ba-b68a-041e09108f1a" %}}
 
 ### Professional Scrum Master™ I
