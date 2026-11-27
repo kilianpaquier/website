@@ -8,5 +8,5 @@ toolchain go1.27.4
 
 require (
 	github.com/joshed-io/reveal-hugo v0.0.0-20260519124615-94e8660849de // indirect
-	github.com/kilianpaquier/hugo-primer v1.4.2 // indirect
+	github.com/kilianpaquier/hugo-primer v1.4.3 // indirect
 )

@@ -2,3 +2,5 @@ github.com/joshed-io/reveal-hugo v0.0.0-20260519124615-94e8660849de h1:d15kkp0aF
 github.com/joshed-io/reveal-hugo v0.0.0-20260519124615-94e8660849de/go.mod h1:aXqv6sUwk2OVl71kJjJAYl4mWhGNThGp1kJR9+VgPM4=
 github.com/kilianpaquier/hugo-primer v1.4.2 h1:LASDWHKg4QnTK06Hum8plr9S5uGpO4XLSglElxdn0jE=
 github.com/kilianpaquier/hugo-primer v1.4.2/go.mod h1:HW656S89b9d6bNH/LWz8bJBP1jEJSELqwMDfwxaBviQ=
+github.com/kilianpaquier/hugo-primer v1.4.3 h1:hAgR7VJyJBjKOJCMJ752g8Xgyjq8rdX0ugJ838zAQ3E=
+github.com/kilianpaquier/hugo-primer v1.4.3/go.mod h1:0aOJ6Uzc5F5CSTGKqTTTBGr3XCUc1aCmAMoW4T+on78=
