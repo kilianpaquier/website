@@ -1,14 +1,16 @@
 ---
 date: 2026-05-31
 description: |-
-  Plugins et paquets *one for all* (agents), standardisés via *Agent Plugin*, *Agent Skills*
-  et *Agent Package Manager*, accompagnés d'une documentation sur l'intégration de l'IA ([**ai.kilianpaquier.dev**](https://ai.kilianpaquier.dev))
+  Plugins et paquets d'agents *one for all*, construits sur *Agent Plugin*, *Agent Skills* et *Agent Package Manager*,
+  avec une documentation sur l'ingénierie IA
 params:
   urls:
     - name: GitLab
       url: https://gitlab.com/kilianpaquier/ai-integration
     - name: GitHub
       url: https://github.com/kilianpaquier/ai-integration
+    - name: Site web
+      url: https://ai.kilianpaquier.dev
 tags:
   - AI
 title: ai-integration

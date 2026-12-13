@@ -1,6 +1,6 @@
 ---
 date: 2025-01-20
-description: A bunch of **ZSH** plugins
+description: A bunch of ZSH plugins
 params:
   urls:
     - name: GitLab

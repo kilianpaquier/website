@@ -1,6 +1,6 @@
 ---
 date: 2024-02-24
-description: Générateur de structures de projets (**GitLab** CI/CD, **GitHub** Actions, Dockerfile, **Helm** charts, **Renovate**, Justfile, licence, etc.)
+description: CLI Kickr pour générer facilement le squelette de vos projets
 params:
   urls:
     - name: GitLab
@@ -10,6 +10,7 @@ params:
 pin: true
 tags:
   - Golang
+  - CICD
   - GitHub Actions
   - GitLab
 title: kickr

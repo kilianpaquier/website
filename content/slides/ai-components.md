@@ -1,12 +1,10 @@
 ---
-date: 2026-12-10
+date: 2026-12-13
 description: Marketplaces, plugins, APM, quelques outils pour partager skills, agents, hooks, et _tutti quanti_
 layout: bundle
 outputs: ["Reveal"]
 tags:
-  - IA
   - AI
-  - Components
 title: Partager ses composants IA
 ---
 

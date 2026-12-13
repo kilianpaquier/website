@@ -1,6 +1,6 @@
 ---
 date: 2024-02-24
-description: Générateur de *builders* pour les structures **Go**, génériques et types importés inclus, utilisable avec `go generate`
+description: Générez facilement des *builders* pour vos structures Go
 params:
   urls:
     - name: GitLab

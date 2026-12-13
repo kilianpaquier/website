@@ -1,6 +1,6 @@
 ---
 date: 2024-02-24
-description: Moteur pour créer des générateurs de structures de projets, de la configuration interactive à la génération des fichiers
+description: Moteur pour créer des générateurs de squelettes de projets, de la configuration interactive à la génération des fichiers
 params:
   urls:
     - name: GitLab

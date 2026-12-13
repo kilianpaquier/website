@@ -1,6 +1,6 @@
 ---
 date: 2024-02-24
-description: Project layout generator (**GitLab** CI/CD, **GitHub** Actions, Dockerfile, **Helm** charts, **Renovate**, Justfile, license, etc.)
+description: Kickr CLI for easy project kickstart generation
 params:
   urls:
     - name: GitLab
@@ -10,6 +10,7 @@ params:
 pin: true
 tags:
   - Golang
+  - CICD
   - GitHub Actions
   - GitLab
 title: kickr
