@@ -8,3 +8,12 @@
         {{ end }}
     </div> -->
 {{ end }}
+
+{{ if .Store.Get "hasMermaid" }}
+    <!-- Mermaid renders after Reveal centers the slide, so recenter it once the diagram size changes -->
+    <script type="text/javascript">
+        document.querySelectorAll(".reveal .mermaid").forEach((elem) => {
+            new ResizeObserver(() => Reveal.layout()).observe(elem);
+        });
+    </script>
+{{ end }}

@@ -18,16 +18,21 @@
 // SLIDES
 
 .reveal {
-    ul, p, code {
+    ul, p {
         font-size: 22px;
     }
 
-    .hljs, code * span {
+    code {
+        font-size: 100%;
+    }
+
+    pre code, .hljs, code * span {
         font-size: 20px; // set text size for highlight zones
     }
 
     pre {
         box-shadow: none; // remove weird focus on highlight zones
+        outline: none; // a clicked block keeps focus, and keyboard navigation then outlines it
     }
 
     h1, h2, h3 {

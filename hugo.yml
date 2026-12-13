@@ -25,6 +25,14 @@ theme:
   - github.com/kilianpaquier/hugo-primer
   - github.com/joshed-io/reveal-hugo
 
+module:
+  imports:
+    # manually retrieve PPTX2HTML to use Hugo build since no release no publish exists
+    - path: github.com/g21589/PPTX2HTML
+      mounts:
+        - source: src
+          target: assets/js/pptx2html
+
 params:
   ######################## Hugo Primer ########################
   hugo_primer:
