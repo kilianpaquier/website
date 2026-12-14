@@ -22,6 +22,8 @@ include: []
 
 pages:
   extends: .pages
+  variables:
+    PAGES_PROJECT_DIR: .
   dependencies:
     - hugo-build
   rules:
