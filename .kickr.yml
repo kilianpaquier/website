@@ -15,5 +15,5 @@ modules:
   - path: .
     deployment:
       auto: true
-      target: netlify
+      target: pages
 platform: gitlab
