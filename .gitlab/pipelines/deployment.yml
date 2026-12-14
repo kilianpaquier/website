@@ -12,7 +12,6 @@ include: []
     url: $CI_PAGES_URL
   variables:
     GIT_STRATEGY: none
-    PAGES_PROJECT_DIR: .
   script:
     - echo "publishing $PAGES_PROJECT_DIR/$BUILD_DIR to GitLab Pages"
   pages:
