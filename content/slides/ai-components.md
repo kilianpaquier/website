@@ -34,27 +34,28 @@ config:
     minNodeWidth: 320
 ---
 flowchart LR
-    agents["`**Agent**
-    Des comportements spécialisés pour certaines tâches`"]
-    commands["`**Commande (ou Prompt)**
-    Un prompt au travers d'un simple /hey`"]
-    hooks["`**Hook**
-    Du déterminisme dans le cycle de vie des agents`"]
-    lsp["`**Serveur LSP**
-    Analyse du code, interactions, comme un IDE`"]
-    mcp["`**Serveur MCP**
-    Communication avec des outils externes (enfin presque)`"]
-    skills["`**Skill**
-    Des recettes, blah blah, au travers d'un simple /hey`"]
-    monitors["`**Monitor**
-    Supervision en arrière-plan (ça vend du rêve hein ?)`"]
     instructions["`**Instructions**
-    Comportement et pratiques de vos agents`"]
+      Comportement et pratiques de vos agents`"]
+    mcp["`**Serveur MCP**
+      Communication avec des outils externes (enfin presque)`"]
+    commands["`**Commande (ou Prompt)**
+      Un prompt au travers d'un simple /hey`"]
+    hooks["`**Hook**
+      Du déterminisme dans le cycle de vie des agents`"]
+    agents["`**Agent**
+      Des comportements spécialisés pour certaines tâches`"]
+    skills["`**Skill**
+      Des recettes, blah blah, au travers d'un simple /hey`"]
+    lsp["`**Serveur LSP**
+      Analyse du code, interactions, **exactement** comme un IDE`"]
+    monitors["`**Monitor**
+      Supervision en arrière-plan
+      (ça vend du rêve hein ?)`"]
 
-    agents ~~~ commands
-    hooks ~~~ lsp
-    mcp ~~~ skills
-    monitors ~~~ instructions
+    instructions ~~~ mcp
+    commands ~~~ hooks
+    agents ~~~ skills
+    lsp ~~~ monitors
 
     classDef done fill:#fbefff,stroke:#c297ff,stroke-width:2px,color:#1f2328
     classDef accent fill:#ddf4ff,stroke:#54aeff,stroke-width:2px,color:#1f2328
@@ -64,40 +65,35 @@ flowchart LR
     classDef severe fill:#fff1e5,stroke:#fb8f44,stroke-width:2px,color:#1f2328
     classDef attention fill:#fff8c5,stroke:#d4a72c,stroke-width:2px,color:#1f2328
     classDef neutral fill:#f6f8fa,stroke:#d0d7de,stroke-width:2px,color:#1f2328
-    class agents done
+    class instructions neutral
+    class mcp sponsors
     class commands accent
     class hooks danger
-    class lsp success
-    class mcp sponsors
+    class agents done
     class skills severe
+    class lsp success
     class monitors attention
-    class instructions neutral
 ```
 
 ---
 
 ### Quoi pour quoi ?
 
-| Besoin                                         | Composant                                           |
-| ---------------------------------------------- | --------------------------------------------------- |
-| "Règle" systématique                           | _Hook_                                              |
-| Contexte permanent                             | _Instructions_                                      |
-| Savoir-faire à la demande                      | _Skill_                                             |
-| Action manuelle via `/nom`                     | _Skill_ avec `disable-model-invocation`             |
-| Comportement spécialisé                        | _Agent_                                             |
-| Système externe (**Jira**, **Context7**, etc.) | Serveur _MCP_, ou un CLI et un bon _skill_          |
-| Diagnostic et navigation dans le code          | Serveur _LSP_ (et/ou Serveur _MCP_ côté navigation) |
-| Surveillance en arrière-plan                   | _Monitor_ (**Claude Code** uniquement)              |
+| Besoin                                                     | Composant                                                                   |
+| ---------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Action garantie (commande à bloquer, enrichir le contexte) | _Hook_                                                                      |
+| Contexte permanent (optionnellement par type de fichier)   | _Instructions_                                                              |
+| Savoir-faire chargé à la demande                           | _Skill_                                                                     |
+| Action manuelle via `/nom`                                 | _Skill_ avec `disable-model-invocation` (eh non ni _command_ ni _prompt_)   |
+| Tâche isolée, avec son contexte et ses outils              | _Agent_ (enfin sous-agent)                                                  |
+| Système "externe" (**Jira**, **Context7**, etc.)           | Un CLI et un bon _skill_ ou un Serveur _MCP_                                |
+| Diagnostic et navigation dans le code                      | Serveur _LSP_ (et/ou Serveur _MCP_ côté navigation, _tousse_ **codegraph**) |
 
----
-
-### Notes importantes
-
-- Un _agent_ vit avec son propre contexte et ses outils
-- Un _agent_ peut être votre agent principal ou un sous-agent
-- Un _hook_ peut bloquer une commande, enrichir le contexte, tracer une action, etc.
-- Les _instructions_ peuvent être chargées par type de fichier ou en permanence (_always on_)
-- Un _skill_ sans nom ni description claire ne sert à rien (il ne sera jamais chargé)
+{{% note %}}
+- Un _skill_ à la description floue ...
+- Un serveur _MCP_ ne coûte plus autant qu'avant ...
+- Les _instructions_ (contenu) coûtent ...
+{{% /note %}}
 
 {{% /section %}}
 
@@ -215,7 +211,22 @@ ma-marketplace/
 ---
 
 ### Démo
+
 {class="h2"}
+
+{{% note %}}
+
+- <https://github.com/docker/skills>
+- <https://github.com/spf13/go-skills>
+
+```sh
+copilot plugin marketplace add docker/skills
+copilot plugin install docker-skills@docker
+copilot plugin marketplace add spf13/go-skills
+copilot plugin install go@go-skills
+```
+
+{{% /note %}}
 
 ---
 
@@ -238,7 +249,21 @@ mon-projet/
 ---
 
 ### Démo
+
 {class="h2"}
+
+{{% note %}}
+
+- <https://github.com/mattpocock/skills> (`diagnosing-bugs`)
+- <https://github.com/akin-ozer/cc-devops-skills> (`k8s-debug`)
+- S'installe aussi au niveau global avec `-g`
+
+```sh
+apm install mattpocock/skills/skills/engineering/diagnosing-bugs
+apm install akin-ozer/cc-devops-skills/devops-skills-plugin/skills/k8s-debug
+```
+
+{{% /note %}}
 
 {{% /section %}}
 
@@ -246,9 +271,9 @@ mon-projet/
 
 ## Pourquoi ce Quickie ?
 
-C'est le bordel, quelques standards, mais chacun fait à sa sauce
-
 Du partage en bonne et due forme, fini les copier-coller, une seule source de vérité
+
+C'est le bordel, quelques standards, mais chacun fait à sa sauce
 
 Comprendre avant d'abstraire
 
